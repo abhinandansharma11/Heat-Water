@@ -1,8 +1,8 @@
 
 
-**Heat and flood early warning for Delhi's 290 wards.** Built for Hackathon 2026, Track 2: Heat and Water.
+**Heat and flood early warning for Delhi's 290 wards.** 
 
-Rahat turns live weather, satellite land cover, terrain and citizen reports into ward-level warnings:
+It turns live weather, satellite land cover, terrain and citizen reports into ward-level warnings:
 safe working hours for outdoor workers, a flood simulator, flood-aware routes, a citizen reporting app with
 photo verification, a ward-officer console with AI-drafted alerts in English and Hindi, a chat and voice
 assistant, an MCP server over the same data, and push alerts that reach a phone even with the app closed.

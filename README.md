@@ -1,6 +1,4 @@
-<p align="center"><img src="frontend/assets/logo-dark.png" alt="Raहत" width="320"></p>
 
-# Raहत (Rahat)
 
 **Heat and flood early warning for Delhi's 290 wards.** Built for Hackathon 2026, Track 2: Heat and Water.
 
